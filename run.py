@@ -199,8 +199,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Toxic Combination Hunter CLI")
     parser.add_argument(
         "command",
+        nargs="?",
+        default="all",
         choices=["all", "generate", "load", "detect", "fix", "evaluate", "stretch", "ui"],
-        help="Pipeline stage to execute",
+        help="Pipeline stage to execute (defaults to 'all')",
     )
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
     parser.add_argument("--rules", type=Path, default=Path("rules.yaml"))
