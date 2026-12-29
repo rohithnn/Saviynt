@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Large generated datasets (keep data/sample/ tracked)
+data/*.csv
+data_seed*/
+output_seed*/
+
+# DuckDB database binaries & WAL files (recreated by `python run.py all`)
+*.duckdb
+*.duckdb.wal
+
+# Environment & secrets
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.docx
+*REPORT.md
+*PRESENTATION.md
+

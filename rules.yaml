@@ -1,0 +1,215 @@
+# Separation-of-Duties (SoD) Rules — Toxic Combination Hunter
+# 26 realistic rules: 11 cross-application, 4 three-way, including all 6 required rules.
+
+rules:
+  - id: SOD-001
+    name: Vendor Create and Payment Approve
+    entitlements:
+      - ENT_FIN_VENDOR_CREATE
+      - ENT_FIN_PAYMENT_APPROVE
+    risk: critical
+    description: Prevents creating a fictitious vendor and approving payments to that vendor.
+
+  - id: SOD-002
+    name: Purchase Order Create and Approve
+    entitlements:
+      - ENT_PROC_PO_CREATE
+      - ENT_PROC_PO_APPROVE
+    risk: critical
+    description: Prevents self-approval of purchase orders and unauthorized spend.
+
+  - id: SOD-003
+    name: Wire Transfer Initiate and Release
+    entitlements:
+      - ENT_TREAS_WIRE_INIT
+      - ENT_TREAS_WIRE_RELEASE
+    risk: critical
+    description: Prevents a single individual from both initiating and releasing a wire transfer.
+
+  - id: SOD-004
+    name: Payroll Master Data Edit and Approve
+    entitlements:
+      - ENT_HR_SALARY_BANK_EDIT
+      - ENT_PAY_PAYROLL_APPROVE
+    risk: critical
+    description: Cross-app conflict preventing editing employee salary/bank details and approving payroll.
+
+  - id: SOD-005
+    name: Code Merge and Production Deploy
+    entitlements:
+      - ENT_SCM_CODE_MERGE
+      - ENT_CICD_PROD_DEPLOY
+    risk: critical
+    description: Cross-app conflict preventing merging code and deploying directly to production.
+
+  - id: SOD-006
+    name: User Create and Admin Role Assign
+    entitlements:
+      - ENT_IAM_USER_CREATE
+      - ENT_IAM_ADMIN_ROLE_ASSIGN
+    risk: critical
+    description: Prevents creating a shadow account and granting it administrative privileges.
+
+  - id: SOD-007
+    name: Invoice Entry and Payment Release
+    entitlements:
+      - ENT_FIN_INVOICE_ENTER
+      - ENT_TREAS_PAYMENT_RELEASE
+    risk: high
+    description: Cross-app conflict preventing entering an invoice and releasing its bank payment.
+
+  - id: SOD-008
+    name: Customer Create and Credit Limit Approve
+    entitlements:
+      - ENT_CRM_CUSTOMER_CREATE
+      - ENT_FIN_CREDIT_LIMIT_APPROVE
+    risk: high
+    description: Cross-app conflict preventing creating a customer and approving its credit limit.
+
+  - id: SOD-009
+    name: Journal Entry Post and Period Close
+    entitlements:
+      - ENT_FIN_JOURNAL_POST
+      - ENT_FIN_PERIOD_CLOSE
+    risk: high
+    description: Prevents posting adjusting journal entries and closing the accounting period.
+
+  - id: SOD-010
+    name: Asset Write-Off and Inventory Adjust
+    entitlements:
+      - ENT_FIN_ASSET_WRITEOFF
+      - ENT_WMS_INVENTORY_ADJUST
+    risk: high
+    description: Cross-app conflict enabling concealment of inventory theft via asset write-off.
+
+  - id: SOD-011
+    name: Expense Report Submit and Approve
+    entitlements:
+      - ENT_EXP_REPORT_SUBMIT
+      - ENT_EXP_REPORT_APPROVE
+    risk: medium
+    description: Prevents employees from approving their own expense reimbursements.
+
+  - id: SOD-012
+    name: Refund Issue and Order Cancel
+    entitlements:
+      - ENT_OMS_REFUND_ISSUE
+      - ENT_OMS_ORDER_CANCEL
+    risk: high
+    description: Prevents issuing refunds on self-cancelled orders without independent review.
+
+  - id: SOD-013
+    name: Audit Log Delete and Privileged Execute
+    entitlements:
+      - ENT_SIEM_LOG_DELETE
+      - ENT_PAM_PRIV_EXEC
+    risk: critical
+    description: Cross-app conflict allowing privileged actions followed by erasure of audit trails.
+
+  - id: SOD-014
+    name: Firewall Rule Edit and Change Approve
+    entitlements:
+      - ENT_NET_FW_RULE_EDIT
+      - ENT_ITSM_CHANGE_APPROVE
+    risk: critical
+    description: Cross-app conflict allowing unauthorized network rule changes with self-approval.
+
+  - id: SOD-015
+    name: Database Schema Alter and Backup Delete
+    entitlements:
+      - ENT_DB_SCHEMA_ALTER
+      - ENT_BACKUP_DELETE
+    risk: critical
+    description: Cross-app conflict allowing destructive database changes while deleting recovery backups.
+
+  - id: SOD-016
+    name: Access Request Approve and Entitlement Provision
+    entitlements:
+      - ENT_IGA_REQ_APPROVE
+      - ENT_IAM_ENTITLEMENT_PROVISION
+    risk: high
+    description: Cross-app conflict undermining independent approval before access provisioning.
+
+  - id: SOD-017
+    name: Contract Draft and Contract Sign
+    entitlements:
+      - ENT_CLM_CONTRACT_DRAFT
+      - ENT_CLM_CONTRACT_SIGN
+    risk: high
+    description: Prevents drafting contract terms and executing final legal signature.
+
+  - id: SOD-018
+    name: Security Scan Suppress and Release Approve
+    entitlements:
+      - ENT_SEC_SCAN_SUPPRESS
+      - ENT_CICD_RELEASE_APPROVE
+    risk: high
+    description: Cross-app conflict allowing suppression of vulnerability findings and approving release.
+
+  - id: SOD-019
+    name: Pricing Override and Discount Approve
+    entitlements:
+      - ENT_CRM_PRICE_OVERRIDE
+      - ENT_CRM_DISCOUNT_APPROVE
+    risk: medium
+    description: Prevents unilateral steep discounting without commercial approval.
+
+  - id: SOD-020
+    name: Vendor Bank Edit and Wire Release
+    entitlements:
+      - ENT_FIN_VENDOR_BANK_EDIT
+      - ENT_TREAS_WIRE_RELEASE
+    risk: critical
+    description: Cross-app conflict allowing diversion of vendor bank details and releasing wire funds.
+
+  - id: SOD-021
+    name: Timecard Edit and Payroll Run
+    entitlements:
+      - ENT_WFM_TIMECARD_EDIT
+      - ENT_PAY_PAYROLL_RUN
+    risk: medium
+    description: Cross-app conflict allowing alteration of worked hours and execution of payroll run.
+
+  - id: SOD-022
+    name: Secret Read and Production Key Rotate
+    entitlements:
+      - ENT_VAULT_SECRET_READ
+      - ENT_VAULT_KEY_ROTATE
+    risk: high
+    description: Allows reading production secrets and rotating keys to conceal unauthorized extraction.
+
+  - id: SOD-023
+    name: Procure-to-Pay Full Cycle (3-Way)
+    entitlements:
+      - ENT_PROC_REQ_CREATE
+      - ENT_WMS_GOODS_RECEIPT
+      - ENT_FIN_AP_PAY
+    risk: critical
+    description: Three-way cross-app conflict allowing requisition, fake receipt, and payment end-to-end.
+
+  - id: SOD-024
+    name: SDLC Change to Production (3-Way)
+    entitlements:
+      - ENT_SCM_COMMIT_WRITE
+      - ENT_SCM_PR_APPROVE
+      - ENT_CICD_PROD_PUSH
+    risk: critical
+    description: Three-way conflict bypassing peer review across commit, approval, and production push.
+
+  - id: SOD-025
+    name: Ghost Employee Payroll Fraud (3-Way)
+    entitlements:
+      - ENT_HR_HIRE_CREATE
+      - ENT_HR_COMP_SET
+      - ENT_PAY_BANK_DISBURSE
+    risk: critical
+    description: Three-way cross-app conflict enabling creation, compensation, and payout of ghost staff.
+
+  - id: SOD-026
+    name: Cloud Billing Manipulation (3-Way)
+    entitlements:
+      - ENT_CLOUD_VM_CREATE
+      - ENT_FIN_BUDGET_EDIT
+      - ENT_FIN_VARIANCE_APPROVE
+    risk: medium
+    description: Three-way conflict allowing unauthorized cloud spend, budget expansion, and variance approval.

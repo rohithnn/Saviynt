@@ -1,0 +1,51 @@
+entitlement_id,app_id,entitlement_name,description,risk_level,is_privileged
+ENT_FIN_VENDOR_CREATE,APP_ERP_FIN,Vendor Create,SoD-sensitive permission: Vendor Create,critical,True
+ENT_FIN_PAYMENT_APPROVE,APP_ERP_FIN,Payment Approve,SoD-sensitive permission: Payment Approve,critical,True
+ENT_PROC_PO_CREATE,APP_PROC,Purchase Order Create,SoD-sensitive permission: Purchase Order Create,high,True
+ENT_PROC_PO_APPROVE,APP_PROC,Purchase Order Approve,SoD-sensitive permission: Purchase Order Approve,critical,True
+ENT_TREAS_WIRE_INIT,APP_TREAS,Wire Transfer Initiate,SoD-sensitive permission: Wire Transfer Initiate,critical,True
+ENT_TREAS_WIRE_RELEASE,APP_TREAS,Wire Transfer Release,SoD-sensitive permission: Wire Transfer Release,critical,True
+ENT_HR_SALARY_BANK_EDIT,APP_HRIS,Salary and Bank Edit,SoD-sensitive permission: Salary and Bank Edit,critical,True
+ENT_PAY_PAYROLL_APPROVE,APP_PAYROLL,Payroll Approve,SoD-sensitive permission: Payroll Approve,critical,True
+ENT_SCM_CODE_MERGE,APP_SCM,Protected Branch Merge,SoD-sensitive permission: Protected Branch Merge,high,True
+ENT_CICD_PROD_DEPLOY,APP_CICD,Production Deploy,SoD-sensitive permission: Production Deploy,critical,True
+ENT_IAM_USER_CREATE,APP_IAM,User Create,SoD-sensitive permission: User Create,high,True
+ENT_IAM_ADMIN_ROLE_ASSIGN,APP_IAM,Admin Role Assign,SoD-sensitive permission: Admin Role Assign,critical,True
+ENT_FIN_INVOICE_ENTER,APP_ERP_FIN,Invoice Enter,SoD-sensitive permission: Invoice Enter,medium,False
+ENT_TREAS_PAYMENT_RELEASE,APP_TREAS,Treasury Payment Release,SoD-sensitive permission: Treasury Payment Release,critical,True
+ENT_CRM_CUSTOMER_CREATE,APP_CRM,Customer Create,SoD-sensitive permission: Customer Create,medium,False
+ENT_FIN_CREDIT_LIMIT_APPROVE,APP_ERP_FIN,Credit Limit Approve,SoD-sensitive permission: Credit Limit Approve,high,True
+ENT_FIN_JOURNAL_POST,APP_ERP_FIN,Journal Entry Post,SoD-sensitive permission: Journal Entry Post,high,True
+ENT_FIN_PERIOD_CLOSE,APP_ERP_FIN,Accounting Period Close,SoD-sensitive permission: Accounting Period Close,critical,True
+ENT_FIN_ASSET_WRITEOFF,APP_ERP_FIN,Asset Write-Off,SoD-sensitive permission: Asset Write-Off,high,True
+ENT_WMS_INVENTORY_ADJUST,APP_WMS,Inventory Adjust,SoD-sensitive permission: Inventory Adjust,high,True
+ENT_EXP_REPORT_SUBMIT,APP_EXP,Expense Report Submit,SoD-sensitive permission: Expense Report Submit,low,False
+ENT_EXP_REPORT_APPROVE,APP_EXP,Expense Report Approve,SoD-sensitive permission: Expense Report Approve,medium,False
+ENT_OMS_REFUND_ISSUE,APP_OMS,Refund Issue,SoD-sensitive permission: Refund Issue,high,True
+ENT_OMS_ORDER_CANCEL,APP_OMS,Order Cancel,SoD-sensitive permission: Order Cancel,medium,False
+ENT_SIEM_LOG_DELETE,APP_SIEM,Audit Log Delete,SoD-sensitive permission: Audit Log Delete,critical,True
+ENT_PAM_PRIV_EXEC,APP_PAM,Privileged Execute,SoD-sensitive permission: Privileged Execute,critical,True
+ENT_NET_FW_RULE_EDIT,APP_NET,Firewall Rule Edit,SoD-sensitive permission: Firewall Rule Edit,critical,True
+ENT_ITSM_CHANGE_APPROVE,APP_ITSM,Change Request Approve,SoD-sensitive permission: Change Request Approve,high,True
+ENT_DB_SCHEMA_ALTER,APP_DB,DB Schema Alter,SoD-sensitive permission: DB Schema Alter,critical,True
+ENT_BACKUP_DELETE,APP_BACKUP,Backup Delete,SoD-sensitive permission: Backup Delete,critical,True
+ENT_IGA_REQ_APPROVE,APP_IGA,Access Request Approve,SoD-sensitive permission: Access Request Approve,high,True
+ENT_IAM_ENTITLEMENT_PROVISION,APP_IAM,Entitlement Provision,SoD-sensitive permission: Entitlement Provision,high,True
+ENT_CLM_CONTRACT_DRAFT,APP_CLM,Contract Draft,SoD-sensitive permission: Contract Draft,medium,False
+ENT_CLM_CONTRACT_SIGN,APP_CLM,Contract Sign,SoD-sensitive permission: Contract Sign,critical,True
+ENT_SEC_SCAN_SUPPRESS,APP_SEC,Security Scan Suppress,SoD-sensitive permission: Security Scan Suppress,high,True
+ENT_CICD_RELEASE_APPROVE,APP_CICD,Release Approve,SoD-sensitive permission: Release Approve,high,True
+ENT_CRM_PRICE_OVERRIDE,APP_CRM,Pricing Override,SoD-sensitive permission: Pricing Override,high,True
+ENT_CRM_DISCOUNT_APPROVE,APP_CRM,Discount Approve,SoD-sensitive permission: Discount Approve,medium,False
+ENT_FIN_VENDOR_BANK_EDIT,APP_ERP_FIN,Vendor Bank Edit,SoD-sensitive permission: Vendor Bank Edit,critical,True
+ENT_WFM_TIMECARD_EDIT,APP_WFM,Timecard Edit,SoD-sensitive permission: Timecard Edit,medium,False
+ENT_PAY_PAYROLL_RUN,APP_PAYROLL,Payroll Run Execute,SoD-sensitive permission: Payroll Run Execute,high,True
+ENT_VAULT_SECRET_READ,APP_VAULT,Production Secret Read,SoD-sensitive permission: Production Secret Read,critical,True
+ENT_VAULT_KEY_ROTATE,APP_VAULT,Key Rotate,SoD-sensitive permission: Key Rotate,critical,True
+ENT_PROC_REQ_CREATE,APP_PROC,Requisition Create,SoD-sensitive permission: Requisition Create,medium,False
+ENT_WMS_GOODS_RECEIPT,APP_WMS,Goods Receipt Post,SoD-sensitive permission: Goods Receipt Post,high,True
+ENT_FIN_AP_PAY,APP_ERP_FIN,AP Payment Execute,SoD-sensitive permission: AP Payment Execute,critical,True
+ENT_SCM_COMMIT_WRITE,APP_SCM,Repository Commit Write,SoD-sensitive permission: Repository Commit Write,medium,False
+ENT_SCM_PR_APPROVE,APP_SCM,Pull Request Approve,SoD-sensitive permission: Pull Request Approve,high,True
+ENT_CICD_PROD_PUSH,APP_CICD,Production Artifact Push,SoD-sensitive permission: Production Artifact Push,critical,True
+ENT_HR_HIRE_CREATE,APP_HRIS,Employee Hire Create,SoD-sensitive permission: Employee Hire Create,high,True

@@ -1,0 +1,83 @@
+{
+  "raw_detection": {
+    "ground_truth_total": 620,
+    "engine_detected_total": 620,
+    "true_positives": 620,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "exceptions_handling": {
+    "ground_truth_active_exceptions": 39,
+    "engine_suppressed_exceptions": 39,
+    "actionable_true_positives": 581,
+    "actionable_false_positives": 0,
+    "actionable_false_negatives": 0
+  },
+  "breakdown_by_type": {
+    "cross_app": {
+      "ground_truth_count": 350,
+      "detected_count": 350,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "cycle": {
+      "ground_truth_count": 109,
+      "detected_count": 109,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "direct": {
+      "ground_truth_count": 218,
+      "detected_count": 218,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "expired_exception": {
+      "ground_truth_count": 27,
+      "detected_count": 27,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "nested": {
+      "ground_truth_count": 218,
+      "detected_count": 218,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "role": {
+      "ground_truth_count": 511,
+      "detected_count": 511,
+      "missed_count": 0,
+      "recall": 1.0
+    },
+    "three_way": {
+      "ground_truth_count": 89,
+      "detected_count": 89,
+      "missed_count": 0,
+      "recall": 1.0
+    }
+  },
+  "fix_verification": {
+    "total_violations_with_fix": 620,
+    "verified_resolved": 620,
+    "verification_rate": 1.0
+  },
+  "toxic_shared_roles_found": 3,
+  "runtime_seconds": {
+    "generate": 10.3722,
+    "load": 2.458,
+    "detect": 3.9173,
+    "fix": 2.7288,
+    "evaluate": 0.0403,
+    "total": 19.5167
+  },
+  "machine_specs": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "python_version": "3.11.9",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_count": 12
+  }
+}

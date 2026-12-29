@@ -1,0 +1,25 @@
+app_id,app_name,owner_id,sensitivity,category
+APP_ERP_FIN,Enterprise Finance ERP,USR_000024,critical,Finance
+APP_PROC,Coupa Procurement,USR_000004,high,Procurement
+APP_TREAS,Global Treasury Workstation,USR_000009,critical,Treasury
+APP_HRIS,Workday HRIS,USR_000002,critical,HR
+APP_PAYROLL,ADP Payroll Cloud,USR_000008,critical,Payroll
+APP_SCM,GitHub Enterprise,USR_000006,high,Engineering
+APP_CICD,Jenkins / ArgoCD Pipeline,USR_000037,critical,DevOps
+APP_IAM,Okta / SailPoint IAM,USR_000025,critical,IAM_Security
+APP_IGA,Access Governance Portal,USR_000025,high,IAM_Security
+APP_CRM,Salesforce CRM,USR_000014,high,Sales
+APP_WMS,SAP Warehouse Mgmt,USR_000003,high,Warehouse
+APP_EXP,Concur Expenses,USR_000024,medium,Finance
+APP_OMS,Order Management System,USR_000001,high,Customer_Support
+APP_SIEM,Splunk SIEM,USR_000025,critical,IAM_Security
+APP_PAM,CyberArk PAM,USR_000025,critical,IAM_Security
+APP_NET,Palo Alto Firewall Manager,USR_000022,critical,IT_Ops
+APP_ITSM,ServiceNow ITSM,USR_000022,high,IT_Ops
+APP_DB,Oracle Production DB,USR_000022,critical,IT_Ops
+APP_BACKUP,Veeam Backup Vault,USR_000022,critical,IT_Ops
+APP_CLM,DocuSign CLM,USR_000013,high,Legal
+APP_SEC,Snyk / Checkmarx Scanner,USR_000025,high,IAM_Security
+APP_WFM,Kronos Timekeeping,USR_000008,medium,Payroll
+APP_VAULT,HashiCorp Vault,USR_000025,critical,IAM_Security
+APP_CLOUD,AWS Organization Console,USR_000037,critical,DevOps

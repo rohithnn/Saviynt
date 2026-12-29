@@ -1,0 +1,51 @@
+role_id,role_name,department,title_affinity,role_type,description
+ROLE_BG_0000,Finance AP Clerk Role 0,Finance,AP Clerk,business,Standard job role for AP Clerk in Finance
+ROLE_BG_0001,Treasury Cash Manager Role 1,Treasury,Cash Manager,business,Standard job role for Cash Manager in Treasury
+ROLE_BG_0002,Procurement Category Manager Role 2,Procurement,Category Manager,business,Standard job role for Category Manager in Procurement
+ROLE_BG_0003,Payroll Payroll Manager Role 3,Payroll,Payroll Manager,business,Standard job role for Payroll Manager in Payroll
+ROLE_BG_0004,HR HR Manager Role 4,HR,HR Manager,business,Standard job role for HR Manager in HR
+ROLE_BG_0005,Engineering Software Engineer Role 5,Engineering,Software Engineer,business,Standard job role for Software Engineer in Engineering
+ROLE_BG_0006,DevOps Cloud Engineer Role 6,DevOps,Cloud Engineer,business,Standard job role for Cloud Engineer in DevOps
+ROLE_BG_0007,IAM_Security SOC Analyst Role 7,IAM_Security,SOC Analyst,business,Standard job role for SOC Analyst in IAM_Security
+ROLE_BG_0008,IT_Ops Service Desk Analyst Role 8,IT_Ops,Service Desk Analyst,business,Standard job role for Service Desk Analyst in IT_Ops
+ROLE_BG_0009,Sales Sales Manager Role 9,Sales,Sales Manager,business,Standard job role for Sales Manager in Sales
+ROLE_BG_0010,Legal Paralegal Role 10,Legal,Paralegal,business,Standard job role for Paralegal in Legal
+ROLE_BG_0011,Warehouse Logistics Lead Role 11,Warehouse,Logistics Lead,business,Standard job role for Logistics Lead in Warehouse
+ROLE_BG_0012,Customer_Support Support Rep Role 12,Customer_Support,Support Rep,business,Standard job role for Support Rep in Customer_Support
+ROLE_BG_0013,Audit IT Auditor Role 13,Audit,IT Auditor,business,Standard job role for IT Auditor in Audit
+ROLE_BG_0014,Product Data Analyst Role 14,Product,Data Analyst,business,Standard job role for Data Analyst in Product
+ROLE_BG_0015,Risk Risk Manager Role 15,Risk,Risk Manager,business,Standard job role for Risk Manager in Risk
+ROLE_BG_0016,Finance AR Analyst Role 16,Finance,AR Analyst,business,Standard job role for AR Analyst in Finance
+ROLE_BG_0017,Treasury Cash Manager Role 17,Treasury,Cash Manager,business,Standard job role for Cash Manager in Treasury
+ROLE_BG_0018,Procurement Procurement Analyst Role 18,Procurement,Procurement Analyst,business,Standard job role for Procurement Analyst in Procurement
+ROLE_BG_0019,Payroll Payroll Manager Role 19,Payroll,Payroll Manager,business,Standard job role for Payroll Manager in Payroll
+ROLE_BG_0020,HR HR Coordinator Role 20,HR,HR Coordinator,business,Standard job role for HR Coordinator in HR
+ROLE_BG_0021,Engineering Senior Engineer Role 21,Engineering,Senior Engineer,business,Standard job role for Senior Engineer in Engineering
+ROLE_BG_0022,DevOps Platform Engineer Role 22,DevOps,Platform Engineer,business,Standard job role for Platform Engineer in DevOps
+ROLE_BG_0023,IAM_Security PAM Admin Role 23,IAM_Security,PAM Admin,business,Standard job role for PAM Admin in IAM_Security
+ROLE_BG_0024,IT_Ops IT Manager Role 24,IT_Ops,IT Manager,business,Standard job role for IT Manager in IT_Ops
+ROLE_BG_0025,Sales SDR Role 25,Sales,SDR,business,Standard job role for SDR in Sales
+ROLE_BG_0026,Legal Contracts Specialist Role 26,Legal,Contracts Specialist,business,Standard job role for Contracts Specialist in Legal
+ROLE_BG_0027,Warehouse Logistics Lead Role 27,Warehouse,Logistics Lead,business,Standard job role for Logistics Lead in Warehouse
+ROLE_BG_0028,Customer_Support Support Rep Role 28,Customer_Support,Support Rep,business,Standard job role for Support Rep in Customer_Support
+ROLE_BG_0029,Audit IT Auditor Role 29,Audit,IT Auditor,business,Standard job role for IT Auditor in Audit
+ROLE_BG_0030,Product Data Analyst Role 30,Product,Data Analyst,business,Standard job role for Data Analyst in Product
+ROLE_BG_0031,Risk Risk Manager Role 31,Risk,Risk Manager,business,Standard job role for Risk Manager in Risk
+ROLE_BG_0032,Finance GL Accountant Role 32,Finance,GL Accountant,business,Standard job role for GL Accountant in Finance
+ROLE_BG_0033,Treasury Cash Manager Role 33,Treasury,Cash Manager,business,Standard job role for Cash Manager in Treasury
+ROLE_BG_0034,Procurement Procurement Lead Role 34,Procurement,Procurement Lead,business,Standard job role for Procurement Lead in Procurement
+ROLE_BG_0035,Payroll Payroll Manager Role 35,Payroll,Payroll Manager,business,Standard job role for Payroll Manager in Payroll
+ROLE_BG_0036,HR Recruiter Role 36,HR,Recruiter,business,Standard job role for Recruiter in HR
+ROLE_BG_0037,Engineering Staff Engineer Role 37,Engineering,Staff Engineer,business,Standard job role for Staff Engineer in Engineering
+ROLE_BG_0038,DevOps Release Engineer Role 38,DevOps,Release Engineer,business,Standard job role for Release Engineer in DevOps
+ROLE_BG_0039,IAM_Security Security Lead Role 39,IAM_Security,Security Lead,business,Standard job role for Security Lead in IAM_Security
+ROLE_BG_0040,IT_Ops SysAdmin Role 40,IT_Ops,SysAdmin,business,Standard job role for SysAdmin in IT_Ops
+ROLE_BG_0041,Sales Account Executive Role 41,Sales,Account Executive,business,Standard job role for Account Executive in Sales
+ROLE_BG_0042,Legal Corporate Counsel Role 42,Legal,Corporate Counsel,business,Standard job role for Corporate Counsel in Legal
+ROLE_BG_0043,Warehouse Logistics Lead Role 43,Warehouse,Logistics Lead,business,Standard job role for Logistics Lead in Warehouse
+ROLE_BG_0044,Customer_Support Support Rep Role 44,Customer_Support,Support Rep,business,Standard job role for Support Rep in Customer_Support
+ROLE_BG_0045,Audit IT Auditor Role 45,Audit,IT Auditor,business,Standard job role for IT Auditor in Audit
+ROLE_BG_0046,Product Data Analyst Role 46,Product,Data Analyst,business,Standard job role for Data Analyst in Product
+ROLE_BG_0047,Risk Risk Manager Role 47,Risk,Risk Manager,business,Standard job role for Risk Manager in Risk
+ROLE_BG_0048,Finance Finance Analyst Role 48,Finance,Finance Analyst,business,Standard job role for Finance Analyst in Finance
+ROLE_BG_0049,Treasury Cash Manager Role 49,Treasury,Cash Manager,business,Standard job role for Cash Manager in Treasury

@@ -1,0 +1,51 @@
+exception_id,user_id,rule_id,owner,reason,created_date,expiry_date
+EXC_00001,USR_007238,SOD-025,USR_000015,Temporary quarter-end exception (now expired),2026-03-26,2026-12-20
+EXC_00002,USR_008394,SOD-023,USR_000008,Approved temporary mitigating control with manager sign-off,2026-08-25,2027-05-23
+EXC_00003,USR_007175,SOD-018,USR_000006,Temporary quarter-end exception (now expired),2026-01-12,2026-10-13
+EXC_00004,USR_003565,SOD-013,USR_000014,Approved temporary mitigating control with manager sign-off,2026-10-01,2027-06-14
+EXC_00005,USR_007313,SOD-003,USR_000018,Approved temporary mitigating control with manager sign-off,2026-10-07,2027-04-17
+EXC_00006,USR_003428,SOD-011,USR_000012,Temporary quarter-end exception (now expired),2026-03-17,2026-11-13
+EXC_00007,USR_001873,SOD-025,USR_000009,Approved temporary mitigating control with manager sign-off,2026-10-26,2027-04-17
+EXC_00008,USR_001825,SOD-012,USR_000005,Temporary quarter-end exception (now expired),2026-06-28,2026-11-24
+EXC_00009,USR_006246,SOD-023,USR_000015,Approved temporary mitigating control with manager sign-off,2026-11-28,2027-04-21
+EXC_00010,USR_006299,SOD-010,USR_000005,Temporary quarter-end exception (now expired),2025-12-07,2026-10-22
+EXC_00011,USR_001783,SOD-025,USR_000010,Approved temporary mitigating control with manager sign-off,2026-12-10,2027-03-04
+EXC_00012,USR_003193,SOD-011,USR_000015,Approved temporary mitigating control with manager sign-off,2026-09-20,2027-03-24
+EXC_00013,USR_002720,SOD-016,USR_000006,Temporary quarter-end exception (now expired),2026-03-25,2026-10-14
+EXC_00014,USR_008974,SOD-007,USR_000015,Approved temporary mitigating control with manager sign-off,2026-09-03,2027-01-14
+EXC_00015,USR_007243,SOD-009,USR_000017,Temporary quarter-end exception (now expired),2025-12-14,2026-11-02
+EXC_00016,USR_006834,SOD-023,USR_000014,Approved temporary mitigating control with manager sign-off,2026-11-09,2027-03-18
+EXC_00017,USR_004238,SOD-002,USR_000003,Temporary quarter-end exception (now expired),2025-12-31,2026-10-26
+EXC_00018,USR_002674,SOD-025,USR_000009,Approved temporary mitigating control with manager sign-off,2026-11-05,2027-03-03
+EXC_00019,USR_007201,SOD-023,USR_000008,Approved temporary mitigating control with manager sign-off,2026-07-22,2027-02-12
+EXC_00020,USR_002127,SOD-011,USR_000008,Temporary quarter-end exception (now expired),2026-02-08,2026-10-25
+EXC_00021,USR_007727,SOD-015,USR_000017,Approved temporary mitigating control with manager sign-off,2026-09-27,2027-03-29
+EXC_00022,USR_009727,SOD-006,USR_000005,Temporary quarter-end exception (now expired),2026-02-19,2026-09-02
+EXC_00023,USR_006199,SOD-020,USR_000010,Approved temporary mitigating control with manager sign-off,2026-09-20,2027-02-15
+EXC_00024,USR_006758,SOD-025,USR_000011,Approved temporary mitigating control with manager sign-off,2026-10-18,2027-04-21
+EXC_00025,USR_002459,SOD-023,USR_000011,Approved temporary mitigating control with manager sign-off,2026-10-19,2027-05-29
+EXC_00026,USR_002391,SOD-026,USR_000015,Temporary quarter-end exception (now expired),2026-01-11,2026-09-27
+EXC_00027,USR_006803,SOD-025,USR_000010,Approved temporary mitigating control with manager sign-off,2026-10-24,2027-03-19
+EXC_00028,USR_002198,SOD-019,USR_000009,Temporary quarter-end exception (now expired),2026-06-07,2026-12-07
+EXC_00029,USR_007633,SOD-013,USR_000004,Approved temporary mitigating control with manager sign-off,2026-10-30,2027-04-17
+EXC_00030,USR_007343,SOD-004,USR_000008,Approved temporary mitigating control with manager sign-off,2026-12-01,2027-05-25
+EXC_00031,USR_000946,SOD-016,USR_000007,Temporary quarter-end exception (now expired),2026-04-23,2026-11-06
+EXC_00032,USR_006459,SOD-023,USR_000001,Approved temporary mitigating control with manager sign-off,2026-12-11,2027-04-05
+EXC_00033,USR_002979,SOD-002,USR_000009,Temporary quarter-end exception (now expired),2026-01-27,2026-12-19
+EXC_00034,USR_009291,SOD-025,USR_000004,Approved temporary mitigating control with manager sign-off,2026-09-24,2027-03-13
+EXC_00035,USR_002707,SOD-024,USR_000013,Temporary quarter-end exception (now expired),2026-07-15,2026-10-15
+EXC_00036,USR_002185,SOD-023,USR_000005,Approved temporary mitigating control with manager sign-off,2026-09-28,2027-05-31
+EXC_00037,USR_006735,SOD-011,USR_000019,Approved temporary mitigating control with manager sign-off,2026-11-20,2027-04-29
+EXC_00038,USR_005869,SOD-017,USR_000005,Temporary quarter-end exception (now expired),2025-12-10,2026-12-24
+EXC_00039,USR_001929,SOD-008,USR_000001,Approved temporary mitigating control with manager sign-off,2026-08-11,2027-04-08
+EXC_00040,USR_007654,SOD-026,USR_000016,Temporary quarter-end exception (now expired),2026-04-16,2026-10-09
+EXC_00041,USR_001571,SOD-025,USR_000018,Approved temporary mitigating control with manager sign-off,2026-12-09,2027-05-02
+EXC_00042,USR_002899,SOD-015,USR_000004,Temporary quarter-end exception (now expired),2026-01-09,2026-11-22
+EXC_00043,USR_001669,SOD-023,USR_000003,Approved temporary mitigating control with manager sign-off,2026-10-13,2027-04-30
+EXC_00044,USR_004274,SOD-025,USR_000014,Approved temporary mitigating control with manager sign-off,2026-10-11,2027-05-01
+EXC_00045,USR_006692,SOD-009,USR_000010,Temporary quarter-end exception (now expired),2026-01-26,2026-09-11
+EXC_00046,USR_002613,SOD-015,USR_000009,Approved temporary mitigating control with manager sign-off,2026-10-23,2027-04-07
+EXC_00047,USR_003022,SOD-015,USR_000013,Temporary quarter-end exception (now expired),2026-01-29,2026-09-04
+EXC_00048,USR_005996,SOD-001,USR_000007,Approved temporary mitigating control with manager sign-off,2026-07-07,2027-02-23
+EXC_00049,USR_005523,SOD-008,USR_000005,Temporary quarter-end exception (now expired),2026-05-14,2026-11-06
+EXC_00050,USR_008162,SOD-023,USR_000017,Approved temporary mitigating control with manager sign-off,2026-08-23,2027-02-11
