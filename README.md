@@ -49,5 +49,4 @@ python run.py fix --data-dir path/to/your_csvs --rules path/to/rules.yaml --out-
 - `dataset_summary.md` — actual vs minimum counts from the real run.
 - `data/sample/` — compact inspectable CSV sample of every table.
 - `DATA.md` — synthetic dataset generator design and realism explanation.
-- `REPORT.md` — architecture, algorithms, complexity, real results, and honest limitations.
-- `PRESENTATION.md` — 10-minute presentation outline and live demo script.
+
