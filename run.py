@@ -262,5 +262,20 @@ def main() -> int:
     return 0
 
 
+def _running_inside_streamlit() -> bool:
+    """Return True when run.py is executed as a Streamlit Cloud entrypoint."""
+    try:
+        from streamlit.runtime.scriptrunner import get_script_run_ctx
+
+        return get_script_run_ctx() is not None
+    except Exception:
+        return False
+
+
 if __name__ == "__main__":
-    raise SystemExit(main())
+    if _running_inside_streamlit():
+        from src.ui import main as ui_main
+
+        ui_main()
+    else:
+        raise SystemExit(main())

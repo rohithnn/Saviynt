@@ -91,9 +91,42 @@ def _render_path_graph(user_label: str, paths_data: List[dict]) -> None:
     plt.close(fig)
 
 
+def _table_exists(table_name: str) -> bool:
+    if not DB_PATH.exists():
+        return False
+    con = duckdb.connect(str(DB_PATH), read_only=True)
+    try:
+        tables = {r[0] for r in con.execute("SHOW TABLES").fetchall()}
+        return table_name in tables
+    finally:
+        con.close()
+
+
+@st.cache_resource(show_spinner="First-time setup: generating synthetic dataset & analyzing SoD violations (~20s)...")
+def _ensure_database_ready() -> bool:
+    """Build output/hunter.duckdb once on cold cloud starts (thread-safe via cache_resource)."""
+    if _table_exists("violations_view"):
+        return True
+    from run import run_all
+    from src.engine import DetectionEngine
+    from src.stretch import detect_privilege_creep, mine_candidate_roles, save_stretch_to_duckdb
+
+    data_dir = ROOT / "data"
+    out_dir = ROOT / "output"
+    skip_gen = (data_dir / "users.csv").exists()
+    run_all(data_dir=data_dir, rules_path=RULES_PATH, out_dir=out_dir, seed=42, skip_generate=skip_gen)
+    engine = DetectionEngine.from_data_dir(data_dir, RULES_PATH)
+    mined_df = mine_candidate_roles(data_dir, engine, min_support=0.03)
+    creep_df = detect_privilege_creep(data_dir, engine)
+    save_stretch_to_duckdb(DB_PATH, mined_df, creep_df)
+    return True
+
+
 def main() -> None:
     st.set_page_config(page_title="Toxic Combination Hunter", layout="wide")
     st.title("Toxic Combination Hunter — SoD Review Screen")
+
+    _ensure_database_ready()
 
     if not DB_PATH.exists():
         st.error(f"DuckDB database not found at `{DB_PATH}`. Run `python run.py all` first.")
